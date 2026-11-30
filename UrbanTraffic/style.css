@@ -1,0 +1,103 @@
+window {
+    background: #f4f8fc;
+    color: #263547;
+    font-family: "Segoe UI";
+}
+
+.sidebar {
+    background: #ffffff;
+    padding: 25px 18px;
+    border-right: 1px solid #dce6f0;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: #1976d2;
+}
+
+.nav-button {
+    background: transparent;
+    color: #405266;
+    border: none;
+    border-radius: 9px;
+    padding: 12px;
+}
+
+.nav-button:hover {
+    background: #e7f1ff;
+    color: #1565c0;
+}
+
+.content {
+    padding: 30px;
+}
+
+.title {
+    font-size: 27px;
+    font-weight: bold;
+    color: #1d3557;
+}
+
+.subtitle {
+    color: #718096;
+    font-size: 14px;
+}
+
+.section-title {
+    font-size: 19px;
+    font-weight: bold;
+    color: #263547;
+    margin-top: 10px;
+}
+
+.feature,
+.algo-card {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+    padding: 13px;
+}
+
+.algo-card {
+    border-left: 5px solid #1976d2;
+}
+
+.map {
+    background: #ffffff;
+    border: 1px solid #dce6f0;
+    border-radius: 14px;
+}
+
+button {
+    background: #1976d2;
+    color: white;
+    border-radius: 8px;
+    padding: 9px 15px;
+}
+
+button:hover {
+    background: #1565c0;
+}
+
+.signal-green,
+.capacity-low {
+    border-left: 5px solid #28a745;
+}
+
+.signal-red,
+.capacity-high {
+    border-left: 5px solid #e53935;
+}
+
+.capacity-medium {
+    border-left: 5px solid #f0a500;
+}
+
+dropdown {
+    background: #ffffff;
+    color: #263547;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 7px;
+}
